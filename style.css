@@ -1,0 +1,83 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #e5e7eb;
+  margin: 0;
+  padding: 0;
+}
+
+.app {
+  max-width: 420px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.date {
+  text-align: center;
+  opacity: 0.8;
+}
+
+.quote-box {
+  background: #020617;
+  padding: 15px;
+  border-left: 4px solid #22c55e;
+  margin: 15px 0;
+  font-style: italic;
+}
+
+.capital {
+  background: #020617;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.capital.done {
+  border-left: 4px solid #22c55e;
+}
+
+.capital.pending {
+  border-left: 4px solid #facc15;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #22c55e;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button.cancel {
+  background: #ef4444;
+}
+
+.add-btn {
+  margin-top: 20px;
+}
+
+.form {
+  margin-top: 20px;
+  background: #020617;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 6px;
+  border: none;
+}
+
+.hidden {
+  display: none;
+}

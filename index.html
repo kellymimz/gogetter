@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Discipline Betting Notebook</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+
+    <h1>📘 Discipline Betting Notebook</h1>
+    <p class="date" id="todayDate"></p>
+
+    <!-- QUOTE SECTION -->
+    <div class="quote-box">
+      <p id="quoteText"></p>
+    </div>
+
+    <!-- CAPITAL TASKS -->
+    <div id="capitalContainer"></div>
+
+    <!-- ADD NEW CAPITAL -->
+    <button class="add-btn" onclick="showAddCapital()">➕ Register New Capital</button>
+
+    <!-- ADD CAPITAL FORM -->
+    <div class="form hidden" id="addCapitalForm">
+      <h3>New Capital</h3>
+
+      <input type="number" id="capitalAmount" placeholder="Capital Amount (e.g. 500)" />
+      <input type="number" step="0.01" id="capitalOdds" placeholder="Daily Odds (e.g. 1.10)" />
+
+      <button onclick="addCapital()">Save Capital</button>
+      <button class="cancel" onclick="hideAddCapital()">Cancel</button>
+    </div>
+
+  </div>
+
+  <script src="quotes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
